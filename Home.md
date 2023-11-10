@@ -1,0 +1,44 @@
+Welcome to the inteaccalmhelp wiki!
+
+
+<h3>Risk Matrix Example:</h3>
+
+Probability / Impact | Low Impact | Medium Impact | High Impact
+-- | -- | -- | --
+Low Probability | Low Risk | Medium Risk | High Risk
+Medium Probability | Medium Risk | High Risk | Very High Risk
+High Probability | High Risk | Very High Risk | Extreme Risk
+
+<p>In this example:</p><ul><li><strong>Low Risk</strong> corresponds to a combination of low probability and low impact.</li><li><strong>Medium Risk</strong> corresponds to either a medium probability and low impact or a low probability and medium impact.</li><li><strong>High Risk</strong> corresponds to a combination of high probability and low impact, low probability and high impact, or medium probability and medium impact.</li><li><strong>Very High Risk</strong> corresponds to either a high probability and medium impact or medium probability and high impact.</li><li><strong>Extreme Risk</strong> corresponds to a combination of high probability and high impact.</li></ul><p>Here's a breakdown of the linkage:</p><ol><li><p><strong>Probability:</strong></p><ul><li>Low Probability: Lower likelihood of the risk event occurring.</li><li>Medium Probability: Moderate likelihood of the risk event occurring.</li><li>High Probability: Higher likelihood of the risk event occurring.</li></ul></li><li><p><strong>Impact:</strong></p><ul><li>Low Impact: The consequence or impact of the risk is relatively minor.</li><li>Medium Impact: The consequence or impact of the risk is moderate.</li><li>High Impact: The consequence or impact of the risk is severe.</li></ul></li><li><p><strong>Risk Level:</strong></p><ul><li>The risk level is determined by combining the probability and impact.</li><li>The higher the probability and impact, the higher the risk level.</li></ul></li><li><p><strong>Risk Response:</strong></p><ul><li>The risk level informs the appropriate risk response strategy.</li><li>Lower-risk events may be accepted or monitored, while higher-risk events may require active mitigation or contingency planning.</li></ul></li></ol>
+
+Grading or assessing the probability of a risk occurrence is a crucial aspect of risk management. Various organizations use different methods to categorize or grade the probability of risks. One common approach is to use a qualitative scale or descriptive terms. Here's a typical qualitative probability scale:
+
+    Low Probability:
+        Events that are unlikely to occur.
+        Often expressed as less than 25% or with terms like "rare" or "unlikely."
+
+    Moderate Probability:
+        Events that have a reasonable chance of occurring.
+        Typically expressed as between 25% and 75% or with terms like "possible" or "moderate."
+
+    High Probability:
+        Events that are likely to occur.
+        Often expressed as more than 75% or with terms like "likely" or "high."
+
+    Very High Probability:
+        Events that are almost certain to occur.
+        Often expressed as more than 90% or with terms like "very likely" or "almost certain."
+
+It's important to note that these terms and percentage ranges are somewhat arbitrary and may vary between organizations. The key is to ensure that the qualitative scale is defined and understood consistently within the project team.
+
+Some organizations may also use a quantitative approach, assigning numerical probabilities to risks. For example:
+
+    0% to 10%: Very Low Probability
+    11% to 30%: Low Probability
+    31% to 70%: Moderate Probability
+    71% to 90%: High Probability
+    91% to 100%: Very High Probability
+
+In a quantitative approach, the percentages represent the likelihood of the risk occurring. Project teams may use historical data, expert judgment, or other methods to estimate these probabilities.
+
+Ultimately, the choice between a qualitative and quantitative approach depends on the nature of the project, the available data, and the preferences of the project team and stakeholders. Regardless of the method used, it's crucial to consistently apply the chosen probability scale and regularly review and update risk assessments throughout the project lifecycle.
