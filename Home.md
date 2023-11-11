@@ -43,6 +43,7 @@ In a quantitative approach, the percentages represent the likelihood of the risk
 
 Ultimately, the choice between a qualitative and quantitative approach depends on the nature of the project, the available data, and the preferences of the project team and stakeholders. Regardless of the method used, it's crucial to consistently apply the chosen probability scale and regularly review and update risk assessments throughout the project lifecycle.
 
+## Risk category
 In a software project, risks can be categorized into various types based on their nature and impact. Here are some common risk categories in a software project:
 
     Technical Risks:
