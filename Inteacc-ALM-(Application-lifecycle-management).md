@@ -58,7 +58,18 @@ If you select the "Requirement" tab of the screen "Requirements", you will find 
  
 Each of the business requirements may have one or many tasks of different types e.g. Tasks related to customization/development of the software, Configuration, SIT, training, UAT, etc.
 
+Tasks are assigned to persons responsible for easy and transparent tracking and followups.
+
 The status of sub-tasks directly updates the status of the main tasks automatically.
+
+### 6.0 Sprint planning and task tracking
+To support the agile methodology of project management or even a mix of agile and waterfall methodologies, you will find all the necessary tools and functionalities you need.
+
+The project manager will have access to create and maintain different sprints, the duration of each sprint is user-definable and dynamic.
+
+Once the sprint is created and not in the past, it is available for planning. Plan one or many tasks for a sprint with just a mouse click.
+
+
  
 <h3>Risk Matrix Example:</h3>
 
