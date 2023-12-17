@@ -69,6 +69,8 @@ The project manager will have access to create and maintain different sprints, t
 
 Once the sprint is created and not in the past, it is available for planning. Plan one or many tasks for a sprint with just a mouse click.
 
+<img width="1796" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/6048e171-7a0c-4bfb-9884-0b753c0827e6">
+
 
  
 <h3>Risk Matrix Example:</h3>
