@@ -7,7 +7,7 @@ INTEACC ALM is used to manage the applications' whole life-cycle management incl
 ## Key elements managed in Inteacc ALM
 
 1. [Business core model and hierarchy of sub-processes](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#10-business-core-model)
-1. [Project, scope, resources, and plan overview]
+1. [Project, scope, resources, and plan overview](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#20-project-plan-overview)
 1. Requirements analysis of projects
 1. Functional and technical specifications
 1. Tasks and sub-tasks creation and management based on the gap analysis
