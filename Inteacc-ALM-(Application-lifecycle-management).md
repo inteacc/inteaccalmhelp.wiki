@@ -90,7 +90,7 @@ These risks assigned to persons can be managed and tracked by the progress/statu
 
 
  
-<h3>Risk Matrix Example:</h3>
+<h4>Risk Matrix Example:</h3>
 
 Probability / Impact | Low Impact | Medium Impact | High Impact
 -- | -- | -- | --
