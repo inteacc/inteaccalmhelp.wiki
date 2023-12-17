@@ -39,7 +39,15 @@ The requirement analysis is done at L4 of the Core model.
 
 One L4 business process may have one or multiple requirements. During the requirement analysis, it is not mandatory to consider whether it is already existing or not. Within the business process L4, create all the business requirements the client company may have.
 
+### 4.0 Specifications
+Write detailed requirements within the requirements screen with examples, if needed:
 
+<img width="1622" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/4268083f-bbef-425a-b0c1-828b402e323c">
+
+You can also upload related documents for additional information
+
+
+ 
 <h3>Risk Matrix Example:</h3>
 
 Probability / Impact | Low Impact | Medium Impact | High Impact
