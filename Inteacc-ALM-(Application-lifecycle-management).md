@@ -4,16 +4,26 @@ INTEACC ALM is used to manage the applications' whole life-cycle management incl
 
 <img width="1359" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/750ee059-680c-4e95-8025-879c64a91a09">
 
-### Key elements managed in Inteacc ALM
-1. Core elements of the Inteacc ALM:
+## Key elements managed in Inteacc ALM
+
 1. Business core model and hierarchy of sub-processes
-1. Project, scope, resources and plan overview
+1. Project, scope, resources, and plan overview
 1. Requirements analysis of projects
 1. Functional and technical specifications
 1. Tasks and sub-tasks creation and management based on the gap analysis
-1. Spint planning and task tracking 
-1. UAT test scripts, planning and execution of UAT with documentation
+1. Sprint planning and task tracking 
+1. UAT test scripts, planning, and execution of UAT with documentation
 1. Risk management throughout the project
+
+### Business core model
+The core model of the business process drives the business operating process and internal control to ensure the business is operated efficiently and cost-effectively. The core model is defined in hierarchy of process and sub-processes. In Inteacc ALM, business process specification is defined at L4 within the hierarchy. e.g.
+
+<img width="1211" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/b8a1ffb8-fa95-423a-a3c2-a6e0bbb8e291">
+
+
+### Project plan overview
+
+<img width="1764" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/1b999d81-6e1b-43b9-a5ab-eb6597d7089c">
 
 
 <h3>Risk Matrix Example:</h3>
