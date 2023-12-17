@@ -23,7 +23,10 @@ The core model of the business process drives the business operating process and
 
 ### Project plan overview
 
+The plan overview is visually movable and the bar of the Gantt chart can be resized visually. If the user has access privileges, such changes are automatically saved.
+
 <img width="1764" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/1b999d81-6e1b-43b9-a5ab-eb6597d7089c">
+
 
 
 <h3>Risk Matrix Example:</h3>
