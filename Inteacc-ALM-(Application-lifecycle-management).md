@@ -13,7 +13,7 @@ INTEACC ALM is used to manage the applications' whole life-cycle management incl
 1. [Tasks and sub-tasks creation and management based on the gap analysis](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#50-task-and-sub-task)
 1. [Sprint planning and task tracking](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#60-sprint-planning-and-task-tracking) 
 1. [UAT test scripts, planning, and execution of UAT with documentation](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#70-uat-test-scripts-planning-and-execution-of-uat-with-documentation)
-1. Risk management throughout the project
+1. [Risk management throughout the project](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#80-risk-management)
 
 ### 1.0 Business core model
 The core model of the business process drives the business operating process and internal control to ensure the business is operated efficiently and cost-effectively. The core model is defined in hierarchy of process and sub-processes. In Inteacc ALM, business process specification is defined at L4 within the hierarchy. e.g.
