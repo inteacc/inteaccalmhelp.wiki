@@ -31,9 +31,13 @@ Moreover, this overview plan controls different task activities within the ALM s
 
 ### 3.0 Requirements analysis
 
-During the requirement analysis, which is done typically through workshops, the team walks through the business process defined by the software editor which is the core of the business application being developed. Through an in-depth review of the business process of the client company and comparing the business process model defined and followed by the software editor, the gaps are identified for the next steps.
+During requirement analysis, which is done typically through workshops, the team walks through the business process defined by the software editor which is the core of the business application being developed. Through an in-depth review of the business process of the client company and comparing the business process model defined and followed by the software editor, the gaps are identified for the next steps.
+
+The requirement analysis is done at L4 of the Core model.
  
 <img width="1746" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/2cc64c90-6231-4ad3-8bdb-ea4b548fee94">
+
+One L4 business process may have one or multiple requirements. During the requirement analysis, it is not mandatory to consider whether it is already existing or not. Within the business process L4, create all the business requirements the client company may have.
 
 
 <h3>Risk Matrix Example:</h3>
