@@ -50,6 +50,15 @@ In the requirement screen, you will find a tab "Specifications" where you can wr
 
 Moreover, you will have visibility on the tasks, UAT scripts, and UAT execution visible within the requirement screen that is related to the requirement.
 
+### 5.0 Task and sub-task
+If you select the "Requirement" tab of the screen "Requirements", you will find the option to select tasks.
+
+<img width="1758" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/091dc72e-6e76-49e2-923a-a356cb6d6fda">
+
+ 
+Each of the business requirements may have one or many tasks of different types e.g. Tasks related to customization/development of the software, Configuration, SIT, training, UAT, etc.
+
+The status of sub-tasks directly updates the status of the main tasks automatically.
  
 <h3>Risk Matrix Example:</h3>
 
