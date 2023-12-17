@@ -1,4 +1,19 @@
-Welcome to the inteaccalmhelp wiki!
+
+INTEACC ALM is used to manage the applications' whole life-cycle management including all the project management processes within a single and integrated software where all actors from business process experts, software architects and developers, project managers, and key users collaborate in real-time.
+
+
+<img width="1359" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/750ee059-680c-4e95-8025-879c64a91a09">
+
+### Key elements managed in Inteacc ALM
+1. Core elements of the Inteacc ALM:
+1. Business core model and hierarchy of sub-processes
+1. Project, scope, resources and plan overview
+1. Requirements analysis of projects
+1. Functional and technical specifications
+1. Tasks and sub-tasks creation and management based on the gap analysis
+1. Spint planning and task tracking 
+1. UAT test scripts, planning and execution of UAT with documentation
+1. Risk management throughout the project
 
 
 <h3>Risk Matrix Example:</h3>
