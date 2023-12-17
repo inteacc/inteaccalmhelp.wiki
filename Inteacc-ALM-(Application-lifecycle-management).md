@@ -58,7 +58,7 @@ If you select the "Requirement" tab of the screen "Requirements", you will find 
  
 Each of the business requirements may have one or many tasks of different types e.g. Tasks related to customization/development of the software, Configuration, SIT, training, UAT, etc.
 
-Tasks are assigned to persons responsible for easy and transparent tracking and followups.
+Tasks are assigned to persons responsible for easy and transparent tracking and follow-ups.
 
 The status of sub-tasks directly updates the status of the main tasks automatically.
 
@@ -70,6 +70,23 @@ The project manager will have access to create and maintain different sprints, t
 Once the sprint is created and not in the past, it is available for planning. Plan one or many tasks for a sprint with just a mouse click.
 
 <img width="1796" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/6048e171-7a0c-4bfb-9884-0b753c0827e6">
+
+
+### 7.0 UAT test scripts, planning, and execution of UAT with documentation
+Each business process L4 has the option to define the UAT "test script template" that is reused in different projects. The test scripts generated from the template can be modified to suit the specific clients/project needs. Thus it can save a lot of time in generating the test scripts.
+
+Once the test scripts are generated, it is assigned to the resource persons i.e. business participants to the project to conduct tests.
+
+Test script:
+The test scripts can have instructions step by step with respective screens of the application so that the tester can easily follow.
+
+Test execution:
+The test execution can be documented with respective screenshots of the tests so that the test can give a transparent view of what has been done and the outcome. Therefore, this is also auditable by the auditors or software quality team.
+
+### 8.0 Risk management
+The Intacc ALM has options to register different risks being identified from time to time. Such risks can be classified, prioritized, and assigned to persons with mitigation and contingency plans.
+
+These risks assigned to persons can be managed and tracked by the progress/status.
 
 
  
