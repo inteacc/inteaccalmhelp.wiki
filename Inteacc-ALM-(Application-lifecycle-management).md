@@ -48,7 +48,7 @@ You can also upload related documents for additional information
 
 In the requirement screen, you will find a tab "Specifications" where you can write the technical and functional specifications.
 
-Moreover, you will have visibility on the tasks related to the requirement.
+Moreover, you will have visibility on the tasks, UAT scripts, and UAT execution visible within the requirement screen that is related to the requirement.
 
  
 <h3>Risk Matrix Example:</h3>
