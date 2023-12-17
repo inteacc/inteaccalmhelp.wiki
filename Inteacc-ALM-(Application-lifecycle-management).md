@@ -27,6 +27,7 @@ The plan overview is visually movable and the bar of the Gantt chart can be resi
 
 <img width="1764" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/1b999d81-6e1b-43b9-a5ab-eb6597d7089c">
 
+Moreover, this overview plan controls different task activities within the ALM software and generates coloured alerts to the assignee and project management teams.
 
 
 <h3>Risk Matrix Example:</h3>
