@@ -15,19 +15,25 @@ INTEACC ALM is used to manage the applications' whole life-cycle management incl
 1. UAT test scripts, planning, and execution of UAT with documentation
 1. Risk management throughout the project
 
-### Business core model
+### 1.0 Business core model
 The core model of the business process drives the business operating process and internal control to ensure the business is operated efficiently and cost-effectively. The core model is defined in hierarchy of process and sub-processes. In Inteacc ALM, business process specification is defined at L4 within the hierarchy. e.g.
 
 <img width="1211" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/b8a1ffb8-fa95-423a-a3c2-a6e0bbb8e291">
 
 
-### Project plan overview
+### 2.0 Project plan overview
 
 The plan overview is visually movable and the bar of the Gantt chart can be resized visually. If the user has access privileges, such changes are automatically saved.
 
 <img width="1764" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/1b999d81-6e1b-43b9-a5ab-eb6597d7089c">
 
 Moreover, this overview plan controls different task activities within the ALM software and generates coloured alerts to the assignee and project management teams.
+
+### 3.0 Requirements analysis
+
+During the requirement analysis, which is done typically through workshops, the team walks through the business process defined by the software editor which is the core of the business application being developed. Through an in-depth review of the business process of the client company and comparing the business process model defined and followed by the software editor, the gaps are identified for the next steps.
+ 
+<img width="1746" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/2cc64c90-6231-4ad3-8bdb-ea4b548fee94">
 
 
 <h3>Risk Matrix Example:</h3>
