@@ -10,7 +10,7 @@ INTEACC ALM is used to manage the applications' whole life-cycle management incl
 1. [Project, scope, resources, and plan overview](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#20-project-plan-overview)
 1. [Requirements analysis of projects](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#30-requirements-analysis)
 1. [Functional and technical specifications](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#40-specifications)
-1. Tasks and sub-tasks creation and management based on the gap analysis
+1. [Tasks and sub-tasks creation and management based on the gap analysis](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#50-task-and-sub-task)
 1. Sprint planning and task tracking 
 1. UAT test scripts, planning, and execution of UAT with documentation
 1. Risk management throughout the project
