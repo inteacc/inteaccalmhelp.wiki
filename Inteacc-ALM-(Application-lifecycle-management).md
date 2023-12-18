@@ -16,10 +16,16 @@ INTEACC ALM is used to manage the applications' whole life-cycle management incl
 1. [Risk management throughout the project](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#80-risk-management)
 
 ### 1.0 Business core model
-The core model of the business process drives the business operating process and internal control to ensure the business is operated efficiently and cost-effectively. The core model is defined in hierarchy of process and sub-processes. In Inteacc ALM, business process specification is defined at L4 within the hierarchy. e.g.
+The core model of the business process drives the business operating process and internal control to ensure the business is operated efficiently and cost-effectively. The core model is defined in the hierarchy of processes and sub-processes. In Inteacc ALM, business process specification is defined at L4 within the hierarchy. e.g.
 
 <img width="1211" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/b8a1ffb8-fa95-423a-a3c2-a6e0bbb8e291">
 
+
+At the business core model level, test case templates are also defined which is used to automatically generate test scripts for the UAT in different projects.
+
+<img width="1789" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/41d1357a-0739-4e2a-aedf-761045422872">
+
+The test case templates contain all the recommended steps for each of the tests with necessary instructions and screenshots from the template. These instructions and screen-shots are to be useful to the UAT user in test execution.
 
 ### 2.0 Project plan overview
 
