@@ -80,6 +80,9 @@ Once the test scripts are generated, it is assigned to the resource persons i.e.
 Test script:
 The test scripts can have instructions step by step with respective screens of the application so that the tester can easily follow.
 
+<img width="1700" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/45068ce5-6d3c-4fcd-8810-2dcf43a58835">
+
+
 Test execution:
 The test execution can be documented with respective screenshots of the tests so that the test can give a transparent view of what has been done and the outcome. Therefore, this is also auditable by the auditors or software quality team.
 
