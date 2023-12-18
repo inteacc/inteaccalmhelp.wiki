@@ -86,6 +86,13 @@ Once the test scripts are generated, it is assigned to the resource persons i.e.
 Test script:
 The test scripts can have instructions step by step with respective screens of the application so that the tester can easily follow.
 
+You can generate test scripts from scratch or generate from the test case scripts that you may have defined at the Business process level. Here is from where and how you can generate test scripts from the test script templates:
+
+<img width="2047" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/ef79e8e7-7320-4a2c-9719-19e2510457d4">
+
+Select as you like to generate test scripts for execution management.
+
+
 <img width="1700" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/45068ce5-6d3c-4fcd-8810-2dcf43a58835">
 
 
