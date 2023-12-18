@@ -92,6 +92,7 @@ You can generate test scripts from scratch or generate from the test case script
 
 Select as you like to generate test scripts for execution management.
 
+The generated or created test scripts may have step-by-step instructions for the user who is testing. The screenshots may help users understand where to go and what it looks like. Example below:
 
 <img width="1700" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/45068ce5-6d3c-4fcd-8810-2dcf43a58835">
 
