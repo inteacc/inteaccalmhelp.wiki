@@ -111,6 +111,9 @@ Tasks are assigned to persons responsible for easy and transparent tracking and 
 
 The status of sub-tasks directly updates the status of the main tasks automatically.
 
+When a task is assigned to any resource person, the Inteacc ALM system automatically sends an email to the person being assigned with the task and info on the task.
+
+
 ## 6.0 Sprint planning and task tracking
 To support the agile methodology of project management or even a mix of agile and waterfall methodologies, you will find all the necessary tools and functionalities you need.
 
