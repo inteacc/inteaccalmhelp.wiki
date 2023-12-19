@@ -15,6 +15,8 @@ INTEACC ALM is used to manage the applications' whole life-cycle management incl
 1. [UAT test scripts, planning, and execution of UAT with documentation](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#70-uat-test-scripts-planning-and-execution-of-uat-with-documentation)
 1. [Risk management throughout the project](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#80-risk-management)
 
+
+
 ### 1.0 Business core model
 The core model of the business process drives the business operating process and internal control to ensure the business is operated efficiently and cost-effectively. The core model is defined in the hierarchy of processes and sub-processes. In Inteacc ALM, business process specification is defined at L4 within the hierarchy. e.g.
 
@@ -27,13 +29,46 @@ At the business core model level, test case templates are also defined which is 
 
 The test case templates contain all the recommended steps for each of the tests with necessary instructions and screenshots from the template. These instructions and screen-shots are to be useful to the UAT user in test execution.
 
-### 2.0 Project plan overview
+### 2.0 Project, scope, resources and plan overview
 
 The plan overview is visually movable and the bar of the Gantt chart can be resized visually. If the user has access privileges, such changes are automatically saved.
 
 <img width="1764" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/1b999d81-6e1b-43b9-a5ab-eb6597d7089c">
 
 Moreover, this overview plan controls different task activities within the ALM software and generates coloured alerts to the assignee and project management teams.
+
+### Scope
+Define project scope - software modules, business process, company or geographies etc.
+
+The Project objectives, scope tab can be used to document and share the objective of the project and brief description. Descripbe the project scope.
+
+<img width="1365" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/53d0ddcc-a7d5-4a45-8a69-59ba2641120b">
+
+
+Define the application modules included as part of the priject scope.
+
+<img width="1057" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/bb2042fb-8374-449c-ae05-7fb0dc20e745">
+
+
+### Resources
+You can create and maintain resource persons by work stream and by organization/company e.g. Software editor, vendor, customer and implementor etc. User groups like developers, project managers, software architects, business process owner, SME etc.
+
+
+<img width="1164" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/26709210-54fe-4202-9ec1-48a0f00bd790">
+
+
+Resourcepersons are created without reference to any project as one resource person can be involved in multiple projects at the same time or in future. Thus, the Inteacc ALM software gives you option to optimize resource usage across different projects too.
+
+### Process owners
+Define business process owners for different business processes e.g. Order to cash, procure to pay, account to report. etc. 
+
+<img width="1534" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/5db2e58d-6b5d-4b13-b03d-6a8fc86c5d25">
+
+
+You may also use option to define process leads for different sub-processes, this may be applicable to any large organization with complex processes or any sub-processes that requires specific expertise.
+
+
+
 
 ### 3.0 Requirements analysis
 
