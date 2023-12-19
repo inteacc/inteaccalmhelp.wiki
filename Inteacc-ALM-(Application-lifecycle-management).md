@@ -15,20 +15,21 @@ INTEACC ALM is used to manage the applications' whole life-cycle management incl
 1. [UAT test scripts, planning, and execution of UAT with documentation](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#70-uat-test-scripts-planning-and-execution-of-uat-with-documentation)
 1. [Risk management throughout the project](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#80-risk-management)
 
-
+<br/>
 
 ### 1.0 Business core model
 The core model of the business process drives the business operating process and internal control to ensure the business is operated efficiently and cost-effectively. The core model is defined in the hierarchy of processes and sub-processes. In Inteacc ALM, business process specification is defined at L4 within the hierarchy. e.g.
 
 <img width="1211" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/b8a1ffb8-fa95-423a-a3c2-a6e0bbb8e291">
-
-
+<br/>
+<br/>
 At the business core model level, test case templates are also defined which is used to automatically generate test scripts for the UAT in different projects.
 
 <img width="1789" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/41d1357a-0739-4e2a-aedf-761045422872">
 
 The test case templates contain all the recommended steps for each of the tests with necessary instructions and screenshots from the template. These instructions and screen-shots are to be useful to the UAT user in test execution.
-
+<br/>
+<br/>
 ### 2.0 Project, scope, resources and plan overview
 
 The plan overview is visually movable and the bar of the Gantt chart can be resized visually. If the user has access privileges, such changes are automatically saved.
@@ -43,7 +44,8 @@ Define project scope - software modules, business process, company or geographie
 The Project objectives, scope tab can be used to document and share the objective of the project and brief description. Descripbe the project scope.
 
 <img width="1365" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/53d0ddcc-a7d5-4a45-8a69-59ba2641120b">
-
+<br/>
+<br/>
 
 Define the application modules included as part of the priject scope.
 
