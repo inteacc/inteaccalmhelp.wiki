@@ -14,6 +14,7 @@ Inteacc ALM helps software companies, integrators, project managers, and IT func
 1. [Sprint planning and task tracking](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#60-sprint-planning-and-task-tracking) 
 1. [UAT test scripts, planning, and execution of UAT with documentation](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#70-uat-test-scripts-planning-and-execution-of-uat-with-documentation)
 1. [Risk management throughout the project](https://github.com/inteacc/inteaccalmhelp/wiki/Inteacc-ALM-(Application-lifecycle-management)#80-risk-management)
+1. Post-implementation supports
 
 <br/>
 
@@ -241,3 +242,8 @@ In a software project, risks can be categorized into various types based on thei
         Competitive Pressures: Risks related to the emergence of strong competitors or changes in the competitive landscape.
 
 It's important for project managers to conduct a thorough risk analysis at the beginning of a project and continuously monitor and manage risks throughout the project lifecycle. This proactive approach helps in identifying potential issues early and implementing appropriate risk mitigation strategies.
+
+## 9.0 Post-implementation supports
+The Inteacc ALM system has functional capabilities to create user requirements from different stakeholders for any issues fix, enhancement of existing functionalities as well as request for new features.
+
+Such requirements can be managed through sprints e.g. prioritization, plan, assign to action owners, track progress etc.
