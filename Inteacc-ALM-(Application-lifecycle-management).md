@@ -1,5 +1,5 @@
 
-INTEACC ALM is used to manage the applications' whole life-cycle management including all the project management processes within a single and integrated software where all actors from business process experts, software architects and developers, project managers, and key users collaborate in real-time.
+Inteacc ALM helps software companies, integrators, project managers, and IT functions of companies implementing software projects. It is used to manage the applications' whole life cycle starting from the Core business process through detailed user requirements, management of tasks related to design, development, risks, and project management processes to the user acceptance test and go-live of the project within a single and integrated software where all actors from business process experts, software architects and developers, project managers, and key users collaborate in real-time.
 
 
 <img width="1359" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/750ee059-680c-4e95-8025-879c64a91a09">
