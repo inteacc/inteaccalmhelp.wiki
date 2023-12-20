@@ -84,14 +84,14 @@ During requirement analysis, which is done typically through workshops, the team
 
 The requirement analysis is done at L4 of the Core model.
  
-<img width="1746" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/2cc64c90-6231-4ad3-8bdb-ea4b548fee94">
+<img width="1216" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/79c9a44e-bd6a-47be-ad93-c4fa92db3b3e">
 
 One L4 business process may have one or multiple requirements. During the requirement analysis, it is not mandatory to consider whether it is already existing or not. Within the business process L4, create all the business requirements the client company may have.
 
 ## 4.0 Specifications
 Write detailed requirements within the requirements screen with examples, if needed:
 
-<img width="1622" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/4268083f-bbef-425a-b0c1-828b402e323c">
+<img width="1219" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/e078cf28-79e2-4dd3-8876-1b2adef2705c">
 
 You can also upload related documents for additional information
 
@@ -102,7 +102,7 @@ Moreover, you will have visibility on the tasks, UAT scripts, and UAT execution 
 ## 5.0 Task and sub-task
 If you select the "Requirement" tab of the screen "Requirements", you will find the option to select tasks.
 
-<img width="1758" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/091dc72e-6e76-49e2-923a-a356cb6d6fda">
+<img width="2048" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/a64dff84-38c2-4670-8b1c-26709ec32e7b">
 
  
 Each of the business requirements may have one or many tasks of different types e.g. Tasks related to customization/development of the software, Configuration, SIT, training, UAT, etc.
@@ -121,7 +121,7 @@ The project manager will have access to create and maintain different sprints, t
 
 Once the sprint is created and not in the past, it is available for planning. Plan one or many tasks for a sprint with just a mouse click.
 
-<img width="1796" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/6048e171-7a0c-4bfb-9884-0b753c0827e6">
+<img width="1769" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/9bfabb32-9d64-45a6-9dfb-3a1ee99608dd">
 
 
 ## 7.0 UAT test scripts, planning, and execution of UAT with documentation
@@ -140,7 +140,7 @@ Select as you like to generate test scripts for execution management.
 
 The generated or created test scripts may have step-by-step instructions for the user who is testing. The screenshots may help users understand where to go and what it looks like. Example below:
 
-<img width="1700" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/45068ce5-6d3c-4fcd-8810-2dcf43a58835">
+<img width="1218" alt="image" src="https://github.com/inteacc/inteaccalmhelp/assets/96451852/446eac16-5dbb-4a70-bac7-6148180057f3">
 
 
 Test execution:
